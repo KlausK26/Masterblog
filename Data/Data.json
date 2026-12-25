@@ -1,0 +1,5 @@
+[
+    {"id": 1, "text": "Mein erster Blogbeitrag!", "author": "Alice"},
+    {"id": 2, "text": "Flask ist Super!", "author": "Bob"},
+    {"id": 3, "text": "REST APIs lernen", "author": "Charlie"}
+]
